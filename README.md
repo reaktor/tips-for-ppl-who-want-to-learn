@@ -598,3 +598,7 @@ As an added bonus, we compiled a list of tech-related YouTube-channels that we, 
 
 - IppSec (security, pentesting, CTF) https://www.youtube.com/c/ippsec/
  
+## My Learning Notes
+
+I am learning Git and GitHub collaboration.
+I have practised forking, cloning, and creating feature branches.
